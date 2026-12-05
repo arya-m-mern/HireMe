@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.log
+.DS_Store
+
+server/uploads/
+*.backup
+*.backup2
+*.backup-job-types
+**/uploads/
+**/uploads/
+
+*.backup*
+server/server/
+src/
+public/
+index.html
+vite.config.js
+package.json
+package-lock.json
+hireme codes.txt
