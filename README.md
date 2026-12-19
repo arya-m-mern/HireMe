@@ -1,61 +1,38 @@
-<div align="center">
-  <img src="src/assets/hireme-banner.png" alt="HireMe Project Banner" width="100%"></div>
-
-<br>
 # HireMe – Student Portfolio & Job Application Platform
 
-A full-stack MERN application designed to connect students with career opportunities through student portfolios, job listings, and job application management.
+A full-stack MERN application designed to connect students with career opportunities through professional student profiles, job listings, and job application management.
 
-## Project Overview
+## Overview
 
-HireMe is a recruitment-focused web application developed to support students in showcasing their profiles, exploring job opportunities, and managing job applications.
+HireMe is a recruitment-focused web application that provides students with a platform to showcase their educational and professional backgrounds, explore job opportunities, and manage their applications.
 
-The platform aims to simplify the job-seeking process by providing an organized environment for students and recruitment-related activities.
+The project aims to simplify the job-seeking process through an organized and user-friendly recruitment platform.
 
-## Features
+## Key Features
 
-### Student
+### Student Features
+- Create and manage student profiles.
+- Showcase educational and professional information.
+- Explore available job opportunities.
+- Apply for suitable job openings.
+- Manage job application details.
 
-- Create and manage student profiles
-- Showcase educational and professional details
-- Explore available job opportunities
-- Apply for suitable job openings
-- Manage job application information
-
-### Recruitment
-
-- Support recruitment and job application workflows
-- Organize job-related information
-- Provide a platform for connecting students with opportunities
+### Recruitment Features
+- Organize job-related information.
+- Support recruitment workflows.
+- Manage student applications.
+- Connect students with career opportunities.
 
 ## Technology Stack
 
-**Frontend**
-
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Ant Design
-- React Router
-- Axios
-- React Toastify
-
-**Backend**
-
-- Node.js
-- Express.js
-
-**Database**
-
-- MongoDB
-- Mongoose
-
-**Tools**
-
-- Git
-- GitHub
-- Visual Studio Code
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML5, CSS3 |
+| UI & Routing | Ant Design, React Router |
+| API & Notifications | Axios, React Toastify |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Tools | Git, GitHub, Visual Studio Code |
 
 ## Project Structure
 
@@ -73,42 +50,46 @@ HireMe/
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/arya-m-mern/HireMe.git
 cd HireMe
 ```
 
-### 2. Install frontend dependencies
+### 2. Install Frontend Dependencies
 
 ```bash
 cd client
 npm install
 ```
 
-### 3. Install backend dependencies
+### 3. Install Backend Dependencies
 
-Open another terminal:
+Open a second terminal:
 
 ```bash
 cd server
 npm install
 ```
 
-### 4. Configure environment variables
+### 4. Configure Environment Variables
 
-Create a `.env` file inside the server folder and configure the required database connection and authentication settings according to the project configuration.
+Create a `.env` file inside the server directory and configure the required environment variables according to the project configuration.
 
-Never upload actual credentials or secret keys to GitHub.
+Never upload passwords, database credentials, or secret keys to GitHub.
 
-### 5. Run the backend
+### 5. Start the Backend
 
-From the server folder, use the development command configured in `package.json`.
+From the server directory:
 
-### 6. Run the frontend
+```bash
+npm run dev
+```
 
-From the client folder:
+### 6. Start the Frontend
+
+From the client directory:
 
 ```bash
 npm run dev
@@ -116,26 +97,25 @@ npm run dev
 
 Open the local URL displayed by Vite in your browser.
 
-## Future Improvements
+## Future Enhancements
 
-- Enhanced job recommendation features
-- Improved student profile management
-- Advanced application tracking
-- Additional recruitment features
-- Deployment and performance improvements
+- Advanced job recommendation features.
+- Improved student profile management.
+- Enhanced application tracking.
+- Additional recruitment functionalities.
+- Cloud deployment and performance improvements.
 
 ## Author
 
 **Arya M**
 
-GitHub: [arya-m-mern](https://github.com/arya-m-mern)
-
-LinkedIn: [Arya M](https://www.linkedin.com/in/arya-m-15848a401/)
-
----
-
-Developed as an individual MERN Stack project.
+- GitHub: [arya-m-mern](https://github.com/arya-m-mern)
+- LinkedIn: [Arya M](https://www.linkedin.com/in/arya-m-15848a401/)
 
 ## Project Repository
 
 [View HireMe on GitHub](https://github.com/arya-m-mern/HireMe)
+
+---
+
+Developed as an individual MERN Stack project.
