@@ -117,5 +117,13 @@ Open the local URL displayed by Vite in your browser.
 [View HireMe on GitHub](https://github.com/arya-m-mern/HireMe)
 
 ---
+## UI Design Showcase
+
+The following image highlights the visual design and user interface of HireMe.
+
+![HireMe UI Design Showcase](./src/assets/hireme-banner.png)
+
+---
 
 Developed as an individual MERN Stack project.
+
