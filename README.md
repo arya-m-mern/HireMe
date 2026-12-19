@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="src/assets/hireme-banner.png" alt="HireMe Project Banner" width="100%"></div>
+
+<br>
 # HireMe – Student Portfolio & Job Application Platform
 
 A full-stack MERN application designed to connect students with career opportunities through student portfolios, job listings, and job application management.
@@ -11,6 +15,7 @@ The platform aims to simplify the job-seeking process by providing an organized 
 ## Features
 
 ### Student
+
 - Create and manage student profiles
 - Showcase educational and professional details
 - Explore available job opportunities
@@ -18,6 +23,7 @@ The platform aims to simplify the job-seeking process by providing an organized 
 - Manage job application information
 
 ### Recruitment
+
 - Support recruitment and job application workflows
 - Organize job-related information
 - Provide a platform for connecting students with opportunities
@@ -25,6 +31,7 @@ The platform aims to simplify the job-seeking process by providing an organized 
 ## Technology Stack
 
 **Frontend**
+
 - React.js
 - JavaScript
 - HTML5
@@ -35,14 +42,17 @@ The platform aims to simplify the job-seeking process by providing an organized 
 - React Toastify
 
 **Backend**
+
 - Node.js
 - Express.js
 
 **Database**
+
 - MongoDB
 - Mongoose
 
 **Tools**
+
 - Git
 - GitHub
 - Visual Studio Code
